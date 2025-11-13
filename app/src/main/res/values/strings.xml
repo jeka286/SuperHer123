@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">SuperHer123</string>
+    <string name="app_name">Супергайс</string>
+    <string name="hero1">Ник День и Ночь</string>
+    <string name="description1">Герой с реактивным ранцем</string>
+    <string name="hero2">Защитник Реальности</string>
+    <string name="description2">Видит истину без искажений</string>
+    <string name="hero3">Андре Великан</string>
+    <string name="description3">Сливается со светом и тьмой</string>
+    <string name="hero4">Бенджамин Храбрый</string>
+    <string name="description4">Черпает силу от несчастного златопольского</string>
+    <string name="hero5">Повелитель debugg</string>
+    <string name="description5">Летит легко, спасая день</string>
+    <string name="hero6">Динамичная Ясмин</string>
+    <string name="description6">Мгновенно меняет форму и силу</string>
 </resources>
